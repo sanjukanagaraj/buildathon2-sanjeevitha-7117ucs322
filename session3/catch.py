@@ -52,3 +52,4 @@ while running:
 
 pygame.quit()
 Copy
+g
